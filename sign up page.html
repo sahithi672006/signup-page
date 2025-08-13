@@ -1,0 +1,101 @@
+<html>
+    <head>
+        <title>signup page</title>
+        <style>
+            body{
+                background-color: blueviolet;
+                font-family: 'roboto',sans-serif;
+            }
+
+            .sign{
+                width:360px;
+                height:620px;
+                margin:auto;
+                background-color: white;
+                border-radius: 3px;
+                
+            }
+
+            h1{
+                text-align:center;
+                padding-top: 15px;
+
+            }
+
+            h4{
+                text-align: center;
+            }
+
+            form{
+                width:300px;
+                margin-left: 20px;
+            }
+
+            form label{
+                display: flex;
+                margin-top: 20px;
+                font-size: 18px;
+            }
+
+            form input{
+                width:100%;
+                padding:7px;
+                border:none;
+                border:1px solid gray;
+                border-radius: 6px;
+                outline:none;
+            }
+
+            input[type="button"]{
+                width:320px;
+                height: 35px;
+                margin-top: 20px;
+                border: none;
+                background-color:goldenrod;
+                color:black;
+                font-size: 18px;
+
+            }
+
+            p{
+                text-align: center;
+                padding-top: 20px;
+            font-size: center;
+        
+            }
+
+            a{
+                color:red;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="sign">
+        <h1>sign up</h1>
+        <h4>its free and only takes a minute</h4>
+        <form>
+            <label>first name</label>
+            <input type="text" placeholder="">
+             <label>last name</label>
+            <input type="text" placeholder="">
+             <label>email</label>
+            <input type="email" placeholder="">
+             <label>password</label>
+            <input type="password" placeholder="">
+             <label>confirm password</label>
+            <input type="password" placeholder="">
+
+            <input type="button" value="submit">
+
+        </form>
+
+        <p>by clicking the sign up button,you agree to our</br>
+            <a href="#">terms and conditions</a> and <a href="#">policy and privacy</a>
+        </p>
+</div>
+
+<p>already have an account?<a href="#">login here</a></p>
+
+    </body>
+</html>
